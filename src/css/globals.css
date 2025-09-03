@@ -1,0 +1,181 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@import url('./scrollbar.css');
+@import url('./draculaTheme.css');
+@import url('./animation.css');
+
+body {
+  @apply bg-[#424242];
+}
+
+textarea {
+    resize: none;
+}
+
+a {
+    /* color: none; */
+    text-decoration: inherit;
+  }
+
+/* ---------------React Tabs ------------*/
+
+.x-error {
+    color: #f01619;
+    font-size: 13px !important;
+    margin: 1px 0px 0px 4px;
+}
+
+.header-tabs .react-tabs__tab--selected .tab-text {
+    color: #fff;
+}
+
+.header-tabs .react-tabs__tab--selected path {
+    fill: #70b0d4;
+}
+
+.header-tabs li ::affter {
+    content: '';
+    position: absolute;
+    left: 0;
+    top: 0;
+    width: 100%;
+    height: 3px;
+    background: red;
+}
+
+.header-tabs .react-tabs__tab--selected .tab-text {
+    color: #fff;
+}
+/* ---------------------------*/
+
+.top-page-tab .ant-tabs-nav .ant-tabs-nav-wrap {
+    justify-content: center;
+}
+
+.top-page-tab .ant-tabs-nav .ant-tabs-nav-wrap .ant-tabs-nav-list {
+    width: 100%;
+    justify-content: space-around;
+}
+.image-slider .carousel.carousel-slider {
+    @apply !overflow-visible;
+}
+
+.image-slider .control-dots {
+    @apply translate-y-10;
+}
+
+.image-slider .control-dots .dot {
+    @apply !w-[10px] !h-[10px] !bg-transparent !rounded-full border border-[#968E8E] !shadow-none max-[1024px]:mx-1;
+}
+
+.image-slider .control-dots .dot.selected {
+    @apply !bg-[#968E8E] border-[#968E8E];
+}
+
+.content-overview .MuiAvatar-colorDefault {
+    width: 38px;
+    height: 38px;
+    margin-left: 6px !important;
+}
+
+.delay-block {
+    display: flex !important;
+    align-items: center;
+    justify-content: center;
+    width: 120px;
+    height: 120px;
+    border-radius: 50%;
+    font-size: 20px;
+    color: #000000;
+    background-color: #ecf7ff;
+    z-index: 2;
+    position: sticky;
+    left: 50%;
+    bottom: 50%;
+    transform: translate(-50%);
+}
+
+.vimeo-block {
+    position: relative;
+    width: 100%; /* Makes the container responsive */
+    padding-bottom: 56.25%; /* 16:9 aspect ratio */
+    height: 0; /* Collapses the height to create an aspect ratio */
+}
+
+.vimeo-block iframe {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+}
+
+.choice-block .MuiFormControlLabel-label {
+    font-size: 12px;
+    color: #374151;
+    line-height: 34px;
+}
+
+.number-block {
+    background: linear-gradient(to right, #c4efe5, #b3d4fc);
+}
+
+.number-block .slider {
+    position: relative;
+    width: 100%;
+}
+
+.number-block .custom-handles {
+    position: absolute;
+    top: -2px;
+    width: 100%;
+    height: 100%;
+    pointer-events: none;
+}
+
+.number-block .custom-handle {
+    position: absolute;
+    transform: translateX(-50%);
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    background-color: #fff;
+    color: #bb86fc;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: 700;
+}
+
+.dt {
+    font-size: 18px;
+    padding: 0 0 0.1em 0;
+    margin: 1em 0 1em 0;
+    font-weight: bold;
+    border-bottom: solid 3px #46a4b8;
+    display: inline-block;
+}
+
+.dd {
+    font-size: 14px;
+    font-weight: bold;
+    margin: 0 0 0 0;
+}
+
+li {
+    margin: 1em 0 1em 0;
+}
+.custom-list {
+    counter-reset: list-counter;
+    padding-left: 0;
+}
+.custom-list li {
+    counter-increment: list-counter;
+    margin-bottom: 0.5rem;
+}
+.custom-list li::before {
+    content: ' (' counter(list-counter) ')';
+    margin-right: 0.5rem;
+}

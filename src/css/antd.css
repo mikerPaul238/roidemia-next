@@ -1,0 +1,10 @@
+.ant-empty{
+    border: 1px solid gray;
+    background: gray;
+    height: 175px;
+    margin-top: 25px;
+}
+.ant-empty-image{
+    margin: auto;
+    margin-top: 27px;
+}
